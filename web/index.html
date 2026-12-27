@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>דרך הלהב — משחק חיתוך סמוראי ב-VR ובמחשב</title>
+  <meta name="description" content="משחק VR לסמוראי בסגנון אנימה בושידו של שנות ה-90: 25 כלי נשק, 45 מטרות לחיתוך, 4 מצבי משחק ו-3 זירות ל-Quest 3 ול-Windows.">
+  <meta property="og:title" content="דרך הלהב — משחק סמוראי ב-VR ובמחשב">
+  <meta property="og:description" content="חתכו טטאמי, פירות, בקבוקים, עצים, שוריקן ויריבים לפי טכניקה, מהירות וסגנון.">
+  <meta property="og:image" content="media/menu.webp">
+  <meta name="theme-color" content="#0e0f29">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23d83320'/%3E%3Cpath d='M7 25L25 7M19 6H26V13' stroke='%23f7edd6' stroke-width='3' stroke-linecap='round' stroke-linejoin='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">דילוג לתוכן</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="דרך הלהב — לראש העמוד">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M4 20L19 5M14 4L20 4L20 10" stroke="#F7EDD6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </span>
+        <span class="brand-title">דרך הלהב</span>
+      </a>
+
+      <nav aria-label="ניווט ראשי">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#modes">מצבי משחק</a></li>
+          <li><a href="#stages">הזירות</a></li>
+          <li><a href="#arsenal">25 כלי הנשק</a></li>
+          <li><a href="#targets">45 החפצים</a></li>
+          <li><a href="#controls">שליטה</a></li>
+          <li><a href="#download">הורדה והתקנה</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-primary btn-sm" href="#download">הורדה למשחק</a>
+        <button class="menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">תפריט</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="hero-tag">Quest 3 + Windows (VR או עכבר)</span>
+          <h1>דרך הלהב</h1>
+          <p class="hero-sub">
+            משחק חיתוך סמוראי בתלת־ממד בסגנון אנימה בושידו של שנות ה-90.
+            כל מכה נמדדת לפי יישור החוד, הדיוק בקו, מהירות התנופה והסגנון — מקטאנה קלאסית ועד חרבות האחים.
+          </p>
+
+          <div class="hero-facts" aria-label="נתוני המשחק">
+            <div class="fact-box"><span class="fact-val">25</span><span class="fact-lbl">כלי נשק</span></div>
+            <div class="fact-box"><span class="fact-val">45</span><span class="fact-lbl">מטרות לחיתוך</span></div>
+            <div class="fact-box"><span class="fact-val">4</span><span class="fact-lbl">מצבי משחק</span></div>
+            <div class="fact-box"><span class="fact-val">36 MB</span><span class="fact-lbl">גודל הורדה</span></div>
+          </div>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#download">הורדה למשחק</a>
+            <a class="btn btn-secondary" href="#modes">צפו במצבי המשחק</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <video autoplay muted loop playsinline controls poster="media/menu.webp" aria-label="סרטון משחק מתוך דרך הלהב">
+            <source src="media/trailer.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-paper" id="modes">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>ארבעה מצבי משחק</h2>
+          <p class="section-lead">כל מצב בוחן צד אחר של החיתוך — מדיוק שקול על עמוד עץ ועד קרב הישרדות מול יריבים חמושים.</p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card">
+            <div class="mode-thumb">
+              <img src="media/trial.webp" alt="מצב מבחן — חיתוך טטאמי לפי קו סימון אדום בדוג׳ו" loading="lazy">
+            </div>
+            <div class="mode-body">
+              <div class="mode-top">
+                <h3>מבחן</h3>
+                <span class="pill">12 תחנות מדורגות</span>
+              </div>
+              <p>
+                מסלול חניכה מובנה: חתך אופקי, אנכי, אלכסונים, בקבוק נקי, במבוק, נייר עדין, פרי באוויר, שוריקן,
+                שני גבעולים בתנופה אחת, נר בוער ועץ מלא. כל תחנה מודדת זווית להב ועמידה בקו המצויר.
+              </p>
+            </div>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-thumb">
+              <img src="media/flow.webp" alt="מצב זרם — חיתוך מטרות באוויר ביער הבמבוק" loading="lazy">
+            </div>
+            <div class="mode-body">
+              <div class="mode-top">
+                <h3>זרם</h3>
+                <span class="pill">90 שניות בקצב עולה</span>
+              </div>
+              <p>
+                חפצים נזרקים ברצפים קצביים משני הצדדים, באלכסונים ובמטחי שוריקן, עם שתי הפוגות פנס שמחלקות
+                את הסיבוב לשלוש מערכות. פספוס שובר את הרצף ומוריד מהדירוג הסופי.
+              </p>
+            </div>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-thumb">
+              <img src="media/duel.webp" alt="מצב דו קרב — לחימה בלוחם דיו וקש על גג הירח" loading="lazy">
+            </div>
+            <div class="mode-body">
+              <div class="mode-top">
+                <h3>דו קרב</h3>
+                <span class="pill">גלים + בוס כל 5 גלים</span>
+              </div>
+              <p>
+                קרב מול לוחמי דיו וקש המתקרבים ותוקפים בתורות. חוסמים או הודפים מכות עם הלהב, שוברים להם את
+                השריון, וחותכים את הפרי בין גלים כדי להשיב חיים שאבדו.
+              </p>
+            </div>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-thumb">
+              <img src="media/zen.webp" alt="מצב תרגול חופשי — בחירת מטרות בדוג׳ו" loading="lazy">
+            </div>
+            <div class="mode-body">
+              <div class="mode-top">
+                <h3>תרגול חופשי</h3>
+                <span class="pill">ללא זמן וללא פסילה</span>
+              </div>
+              <p>
+                בוחרים מה תולים, מציבים או זורקים — טטאמי, במבוק, בקבוקים, עצים, שוריקן, נייר, פנסים, יריב
+                או ערבוב מכל דבר — ומתאמנים בקצב שלכם.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <div class="score-bar">
+          <span class="score-badge">מערכת הדירוג (S עד F)</span>
+          <p>
+            כל חיתוך מחשב שלושה מדדים בזמן אמת: <strong>טכניקה</strong> (45% — יישור החוד ומרכוז החתך),
+            <strong>מהירות</strong> (30% — עוצמת המכה מעל סף החומר) ו<strong>סגנון</strong> (25% — אורך הקשת, גיוון כיוונים ורצף).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-dark" id="stages">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>שלוש זירות ואויבי הדו־קרב</h2>
+          <p class="section-lead">כל זירה בנויה בתלת־ממד מלא עם תאורת אנימה, שמיים מצוירים ומוזיקה מקורית משלה.</p>
+        </div>
+
+        <div class="stages-grid">
+          <article class="stage-card">
+            <img src="media/menu.webp" alt="זירת הדוג׳ו — אולם עץ פתוח לגן יפני והר מושלג" loading="lazy">
+            <div class="stage-body">
+              <h3>הדוג׳ו</h3>
+              <p>אולם אימונים מעץ חם הפתוח לגן יפני עם גשר אדום, עצי אדר והר מושלג באור אחר הצהריים.</p>
+            </div>
+          </article>
+
+          <article class="stage-card">
+            <img src="media/flow_cut.webp" alt="זירת יער הבמבוק — שביל אבן, שער טוריאי וערפל בוקר" loading="lazy">
+            <div class="stage-body">
+              <h3>יער הבמבוק</h3>
+              <p>שביל אבן עתיק, פנסי גן ושער מקדש בתוך ערפל בוקר ירוק וקריר.</p>
+            </div>
+          </article>
+
+          <article class="stage-card">
+            <img src="media/duel_boss.webp" alt="זירת גג הירח — קרב לילי מול יריב מאסטר תחת ירח ענק" loading="lazy">
+            <div class="stage-body">
+              <h3>גג הירח</h3>
+              <p>קרב לילי על גג הטירה תחת ירח ענק, פגודה מוארת ודגלי קרב המתנופפים ברוח.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="enemies-strip">
+          <div>
+            <h3>חמישה יריבי דיו וקש</h3>
+            <p>
+              האויבים אינם מדממים — בחיתוך נקי הם מתפוצצים לנייר וכתמי דיו מצוירים. הם מסמנים כל מכה לפני התקיפה,
+              מתפזרים מסביב לשחקן ותוקפים בתורות הוגנות.
+            </p>
+            <div class="enemy-tags">
+              <span class="enemy-tag">רונין בכובע קש</span>
+              <span class="enemy-tag">לוחם שריון וקרניים</span>
+              <span class="enemy-tag">נינג׳ה זריז</span>
+              <span class="enemy-tag">לוחם במסכת שועל</span>
+              <span class="enemy-tag">יריב מאסטר (בוס 3 שלבים)</span>
+            </div>
+          </div>
+          <div class="enemy-shot">
+            <img src="media/results.webp" alt="מגילת הדין בסיום סיבוב עם פירוט טכניקה, מהירות ודירוג" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-mid" id="arsenal">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>הנשקייה: 25 כלי נשק</h2>
+          <p class="section-lead">כל להב בנוי מפרופורציות ייחודיות ומשנה בפועל את הטווח, החדות, הסלחנות לזווית ומהירות ההנפה.</p>
+        </div>
+
+        <div class="armory-showcase">
+          <img src="media/armory.webp" alt="חדר הנשקייה במשחק — חרבות מרחפות עם לוח נתונים בעברית" loading="lazy">
+          <div class="armory-note">
+            <h3>חרב בכל יד — כולל חרבות האחים</h3>
+            <p>
+              בנשקייה אפשר לבחון כל להב מקרוב, לנסות אותו מיד על בקבוקים, טטאמי ופירות, ולהחזיק נשק שונה בכל יד.
+              אם בוחרים באחת מ<strong>חרבות האחים</strong> (הבכור או הצעיר), אפשר לצרף מיד את אחיה ליד השנייה.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar" id="weapon-filters" role="group" aria-label="סינון כלי נשק"></div>
+        <div class="weapons-grid" id="weapons-grid"></div>
+      </div>
+    </section>
+
+    <section class="band-paper" id="targets">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>45 חפצים לחיתוך אמיתי</h2>
+          <p class="section-lead">כל עצם נחתך בזמן אמת בדיוק לאורך מישור החרב — לשני חצאים שלמים עם חומר פנימי ורסיסים תואמים.</p>
+        </div>
+
+        <div class="targets-grid" id="targets-grid"></div>
+      </div>
+    </section>
+
+    <section class="band-dark" id="controls">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>שליטה ב-VR ובמחשב</h2>
+          <p class="section-lead">אותו משחק רץ במשקפי VR ובמחשב רגיל — ללא צורך במשקפיים כדי להתנסות.</p>
+        </div>
+
+        <div class="controls-grid">
+          <div class="control-panel">
+            <h3>Meta Quest 3 / PC VR</h3>
+            <ul class="control-list">
+              <li><span class="key-pill">הנפת שלט</span><span>חיתוך חופשי לפי מהירות היד ויישור החוד</span></li>
+              <li><span class="key-pill">Grip ביד פנויה</span><span>אחיזה בשתי ידיים ליד הניצב ליציבות ולדיוק</span></li>
+              <li><span class="key-pill">סטיק למעלה/למטה</span><span>הטיית זווית הלהב ושמירת ההעדפה</span></li>
+              <li><span class="key-pill">הפניית הלהב</span><span>חסימה והדיפה של מכות יריבים בדו־קרב</span></li>
+              <li><span class="key-pill">Menu (יד שמאל)</span><span>השהיית המשחק או חזרה שלב אחורה</span></li>
+              <li><span class="key-pill">כיול בתפריט</span><span>התאמה אוטומטית למשחק בעמידה או בישיבה</span></li>
+            </ul>
+          </div>
+
+          <div class="control-panel">
+            <h3>Windows (עכבר ומקלדת)</h3>
+            <ul class="control-list">
+              <li><span class="key-pill">גרירה שמאלית</span><span>הנפת חרב וחיתוך לאורך הקו שציירתם</span></li>
+              <li><span class="key-pill">לחצן ימני</span><span>עמידת הגנה לחסימת מכות בדו־קרב</span></li>
+              <li><span class="key-pill">גלגלת עכבר</span><span>כיוון סיבוב הלהב בעמידה ובהגנה</span></li>
+              <li><span class="key-pill">A / D או חיצים</span><span>הישענות הצידה להתחמקות ממכות</span></li>
+              <li><span class="key-pill">Esc</span><span>השהיית המשחק או חזרה שלב אחורה</span></li>
+              <li><span class="key-pill">חיבור משקפיים</span><span>מזהה אוטומטית OpenXR / SteamVR אם מחובר</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="band-paper" id="download">
+      <div class="wrap">
+        <div class="section-head">
+          <h2>הורדה והתקנה</h2>
+          <p class="section-lead">בחרו את הגרסה המתאימה למכשיר שלכם — כל חבילה שוקלת כ-36 מגה־בייט בלבד.</p>
+        </div>
+
+        <div class="download-grid">
+          <div class="dl-card">
+            <div class="dl-top">
+              <h3>Meta Quest 3 (APK)</h3>
+              <span class="dl-size">36.4 MB</span>
+            </div>
+            <p>
+              אפליקציית אנדרואיד עצמאית (OpenXR / Vulkan, 90Hz) שרצה ישירות על משקפי Meta Quest 3 בלי כבל ובלי מחשב.
+            </p>
+            <a class="btn btn-primary" href="downloads/DerechHaLahav.apk" download>הורד ל-Quest 3 (.apk)</a>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-top">
+              <h3>Windows 64-bit (EXE)</h3>
+              <span class="dl-size">36.5 MB ZIP</span>
+            </div>
+            <p>
+              גרסה ניידת למחשב: חולצים ומריצים. תומכת הן במשקפי PC VR דרך OpenXR והן במשחק רגיל בעכבר ומקלדת.
+            </p>
+            <a class="btn btn-primary" href="downloads/DerechHaLahav-Windows.zip" download>הורד ל-Windows (.zip)</a>
+          </div>
+        </div>
+
+        <div class="install-grid">
+          <div class="install-box">
+            <h3>מדריך התקנה ל-Quest 3 (עצמאי, בלי מחשב במשחק)</h3>
+            <ol class="steps-list">
+              <li><strong>הפעלת מצב מפתח (Developer Mode):</strong> פתחו בטלפון את אפליקציית <strong>Meta Horizon</strong> ← מכשירים ← בחרו את ה-Quest 3 ← הגדרות משקפיים ← <strong>מצב מפתח</strong> והפעילו. אם האפשרות נעולה, רשמו ארגון מפתח חינמי ב־<code>developer.meta.com</code>.</li>
+              <li><strong>חיבור USB ואישור ניפוי באגים:</strong> חברו את המשקפיים למחשב בכבל USB-C, הרכיבו אותם ואשרו את ההודעה <strong>Allow USB Debugging</strong> (סמנו "אפשר תמיד ממחשב זה").</li>
+              <li><strong>התקנת ה-APK:</strong> גררו את <code>DerechHaLahav.apk</code> לתוך <strong>SideQuest</strong> (או לחצן Install APK), השתמשו ב-<strong>Meta Quest Developer Hub</strong>, או הריצו <code>adb install -r DerechHaLahav.apk</code>.</li>
+              <li><strong>הפעלה מתוך המשקפיים:</strong> פתחו את ספריית האפליקציות (App Library), לחצו למעלה על תפריט הסינון ובחרו <strong>Unknown Sources (מקורות לא ידועים)</strong>, ואז לחצו על <strong>Derech HaLahav</strong>.</li>
+            </ol>
+            <p class="install-tip">טיפ: אפשר לשחק בעמידה או בישיבה — לחצו בתפריט על <strong>כיול</strong>, ובזמן משחק השתמשו בסטיק למעלה/למטה להתאמת זווית הלהב ביד.</p>
+          </div>
+
+          <div class="install-box">
+            <h3>מדריך התקנה ל-Windows (PC VR או עכבר ומקלדת)</h3>
+            <ol class="steps-list">
+              <li><strong>חילוץ הקבצים:</strong> הורידו את <code>DerechHaLahav-Windows.zip</code> וחלצו את <strong>כל</strong> תוכן הארכיון לתיקייה במחשב (לא להריץ מתוך קובץ ה-ZIP).</li>
+              <li><strong>למשחק ב-PC VR:</strong> חברו את ה-Quest 3 או משקפי VR למחשב דרך <strong>Meta Quest Link / Air Link</strong>, <strong>Virtual Desktop</strong> או <strong>SteamVR</strong> לפני ההפעלה — המשחק מזהה OpenXR אוטומטית.</li>
+              <li><strong>למשחק במחשב רגיל:</strong> הפעילו ישירות את <code>Derech HaLahav.exe</code> (אם Windows SmartScreen מופיע: לחצו "מידע נוסף" ← "הפעל בכל זאת") ושחקו בעכבר ובמקלדת.</li>
+            </ol>
+            <p class="install-tip">אם חיברתם משקפיים כשהמשחק כבר פתוח, ה-VR יתחבר אוטומטית בלי צורך להפעיל מחדש.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>דרך הלהב — פותח ב-Unity 6 (URP / OpenXR) • כל הזכויות שמורות</div>
+      <div class="footer-links">
+        <a href="#top">למעלה</a>
+        <a href="#modes">מצבי משחק</a>
+        <a href="#arsenal">נשקייה</a>
+        <a href="#download">הורדה</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
